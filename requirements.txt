@@ -1,0 +1,30 @@
+# Core Framework
+streamlit>=1.17.0
+
+# Database
+neo4j>=5.9.0
+
+# LangChain and LLM
+langchain>=0.14.0
+langchain-groq>=0.1.0
+langchain-community>=0.14.0
+
+# Embeddings and ML
+sentence-transformers>=2.2.0
+huggingface-hub>=0.13.2
+
+# Graph Visualization
+networkx>=3.0
+plotly>=5.8.0
+pyvis>=0.1.9
+
+# Document Processing
+pypdf>=3.0.0
+
+# Environment Variables
+python-dotenv>=0.21.0
+
+# Additional Dependencies
+numpy>=1.24.0
+pandas>=2.0.0
+
